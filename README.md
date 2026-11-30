@@ -1,86 +1,136 @@
 # Personal Project Showcase
 
-## Description
+## About the Project
 
-A responsive Single Page Application (SPA) built with React to showcase personal and professional projects. Users can browse projects, search for specific projects, add new projects dynamically and navigate to individual project details.
+This is a personal project showcase that I developed using React for my Moringa School summative assessment.
 
-This application was developed as part of the Moringa School Software Engineering summative assessment.
+Since I already work with websites, I decided to use some of my actual projects instead of creating fictional ones. The idea was to build a platform where I could showcase my work and easily add more projects as I continue developing my skills.
 
 ## Features
 
-- Display a list of projects with images and descriptions.
-- Dynamically add new projects through a controlled form.
-- Search and filter projects in real time.
-- View individual project details through client-side routing.
-- Access live project websites.
-- Fetch initial project data from a JSON file.
-- Persist added projects using localStorage.
-- Responsive design for desktop, tablet and mobile devices.
-- Loading, error and empty search states.
+- Display existing projects with their titles, descriptions and images.
+- Add new projects using a form.
+- Search and filter projects without refreshing the page.
+- View individual project details.
+- Visit the live websites of existing projects.
+- Save newly added projects using localStorage.
+- Responsive layout for different screen sizes.
+- Display appropriate messages when projects are loading, unavailable or not found.
 
 ## Technologies Used
 
 - React
 - JavaScript
-- HTML5
-- CSS3
+- HTML and CSS
 - Vite
 - React Router
 - Fetch API
-- Jest
-- React Testing Library
+- Jest and React Testing Library
 - ESLint
 
-## Installation and Setup
+## Getting Started
 
-1. Clone the repository.
-2. Open the project directory in your terminal.
-3. Run `npm install` to install the dependencies.
-4. Run `npm run dev` to start the development server.
-5. Open the localhost URL displayed in the terminal.
+Clone the repository:
 
-## Usage
+```bash
+git clone https://github.com/d-riuki/portfolio-platform.git
+```
 
-- Browse the available projects on the landing page.
-- Enter a project title and description to add a new project.
-- Use the search bar to filter projects.
-- Click View Details to learn more about a project.
-- Click Live Website to visit the original website.
+Navigate to the project folder:
 
-## Component Hierarchy
+```bash
+cd portfolio-platform
+```
 
-- App
-  - Header
-  - Home
-    - ProjectForm
-    - SearchBar
-    - ProjectList
-      - ProjectCard
-      - EmptyState
-  - ProjectDetails
-  - NotFound
-  - Footer
+Install the required dependencies:
 
-Project state and data fetching are managed through the reusable useProjects custom hook.
+```bash
+npm install
+```
+
+Start the application:
+
+```bash
+npm run dev
+```
+
+Open the localhost link provided in the terminal to access the application.
+
+## How to Use the Application
+
+Once the application is running, you can:
+
+1. Browse the existing projects.
+2. Add a new project by entering its title and description.
+3. Use the search bar to find a specific project.
+4. Click View Details to open an individual project.
+5. Visit the live website where a link is available.
+
+Added projects remain available after refreshing the page because they are saved in the browser's localStorage.
+
+## Project Structure
+
+The application is divided into reusable components to make the code easier to manage.
+
+- **components:** Contains the header, footer, project form, search bar, project list and project cards.
+- **pages:** Contains the home page, project details page and the not-found page.
+- **hooks:** Contains the custom hook used to fetch and manage project data.
+- **styles:** Contains the application styling.
+- **tests:** Contains the automated tests.
+- **public:** Contains the initial project data and website images.
+
+## React Concepts Applied
+
+### Components and Props
+
+The application uses functional components. Props are used to pass project data and callback functions between parent and child components.
+
+### State Management
+
+The useState hook is used to manage projects, form inputs and search functionality. Shared project state is managed through the useProjects custom hook.
+
+### Event Handling
+
+Event handlers are used to manage form submissions, input changes, search filtering and button interactions.
+
+### Data Fetching
+
+The initial project data is retrieved from the projects.json file using the Fetch API and useEffect. LocalStorage is used to retain project data after refreshing the application.
+
+### Routing
+
+React Router is used to navigate between the home page and individual project details without reloading the entire application.
+
+### Styling
+
+I went with a simple design. I wanted the focus to remain on the projects rather than having too many design elements. CSS media queries are used to make the layout responsive.
 
 ## Testing
 
-Run `npm test` to execute the Jest and React Testing Library tests.
+The application was tested using Jest and React Testing Library.
 
-The application includes eight passing tests covering project rendering, form submission, search filtering, empty search results, clearing searches, form resetting, project navigation and website links.
+The eight tests cover:
 
-Run `npm run lint` to check code quality.
+- Displaying existing projects.
+- Adding a new project.
+- Filtering projects.
+- Displaying an empty search message.
+- Clearing search results.
+- Resetting the form after submission.
+- Navigating to project details.
+- Displaying the correct website link.
 
-Run `npm run build` to generate the production build.
+All eight tests passed during development.
 
-## Known Limitations
+To run the tests:
 
-- Newly added projects are stored locally in the browser and are not synchronized across devices.
-- Initial project data is fetched from a local JSON file rather than an external API.
-- Newly added projects use placeholder thumbnails.
-- The application does not currently include project editing or deletion.
 
-## Featured Projects
+```bash
+npm test
+```
+
+
+## Projects Featured
 
 - Personal Portfolio Website
 - Horizon Nest Travels

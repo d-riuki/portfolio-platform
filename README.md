@@ -136,6 +136,10 @@ npm test
 - Horizon Nest Travels
 - Fourway Construction
 
+## Application Preview
+
+![Personal Project Showcase](public/images/showcase.png)
+
 ## Author
 
 Diana Muriuki

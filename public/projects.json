@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "title": "Personal Portfolio Website",
+    "description": "A personal portfolio showcasing my professional background, technical skills and completed projects.",
+    "category": "Web Development",
+    "image": "images/portfolio.png",
+    "url": "https://d-riuki.github.io/portfolio-website/"
+  },
+  {
+    "id": "2",
+    "title": "Horizon Nest Travels",
+    "description": "A travel website designed to showcase travel experiences, destinations and tourism services.",
+    "category": "Travel & Tourism",
+    "image": "images/horizon.png",
+    "url": "https://horizonnesttravels.com/"
+  },
+  {
+    "id": "3",
+    "title": "Fourway Construction",
+    "description": "A corporate website showcasing construction services, civil engineering expertise and completed infrastructure projects.",
+    "category": "Corporate Website",
+    "image": "images/fourway.png",
+    "url": "https://fourwayconstruction.co.ke/"
+  }
+]
